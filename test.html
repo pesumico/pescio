@@ -136,8 +136,7 @@ transform: rotateY(180deg);
 border: 1px solid #d8ccb7;
 }
 
-@media
- (max-width: 768px) {
+@media (max-width: 768px) {
 html,
 body {
 height: 100vh;
@@ -189,7 +188,7 @@ height: 250px;
 </head>
 <body>
 <header>
-<img src="gensyn.jpg" alt="Kite Logo" />
+<img src="gensyn.jpg" alt="Gensyn Logo" />
 <h1>Gensyn Fact Cards</h1>
 </header>
 
@@ -253,8 +252,8 @@ if (!firstCard) return;
 const cardWidth = firstCard.offsetWidth;
 const screenWidth = window.innerWidth;
 const sidePad = Math.max(40, (screenWidth - cardWidth) / 2);
-http://container.style.paddingLeft = `${sidePad}px`;
-http://container.style.paddingRight = `${sidePad}px`;
+container.style.paddingLeft = `${sidePad}px`;
+container.style.paddingRight = `${sidePad}px`;
 }
 
 window.addEventListener("load", adjustPadding);
